@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "sha256:clean9876543210fedcba",
+    "RepoTags": ["demo-app:1.0.0-hardened"],
+    "Config": {
+      "User": "appuser",
+      "Env": [
+        "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "APP_ENV=production",
+        "LOG_LEVEL=info"
+      ],
+      "ExposedPorts": {
+        "8000/tcp": {}
+      }
+    },
+    "packages": [
+      {
+        "name": "requests",
+        "version": "2.32.3",
+        "ecosystem": "PyPI"
+      },
+      {
+        "name": "urllib3",
+        "version": "2.2.3",
+        "ecosystem": "PyPI"
+      }
+    ]
+  }
+]
