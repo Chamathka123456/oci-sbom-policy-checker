@@ -1,0 +1,9 @@
+block_root_user: true
+block_env_secrets: true
+max_vulnerabilities: 0
+secret_key_patterns:
+  - SECRET
+  - PASSWORD
+  - API_KEY
+  - TOKEN
+  - PRIVATE_KEY
